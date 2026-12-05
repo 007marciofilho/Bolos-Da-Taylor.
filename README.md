@@ -1,2 +1,2 @@
-# Bolos-Da-Taylor.
+# Bolos-Da-Taylor
 Bolos
